@@ -39,7 +39,7 @@ export const API = {
       return res.data;
     } catch (error: any) {
       const msg = getErrorMessage(error, 'Error while fetching bookings');
-      throw new Error(msg);
+      throw new Error(msg);      
     }
   },
 };
